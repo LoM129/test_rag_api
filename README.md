@@ -40,7 +40,7 @@ source activate llm_env/bin/activate
 ### Installation 
 1. Clone this repository to your local machine.
 ```bash
-https://github.com/AshishSinha5/rag_api.git
+https://github.com/LoM129/rag_api.git
 cd rag_api
 ```
 2. Install the required Python packages.
